@@ -1,0 +1,20 @@
+{
+    "logs": [
+        {
+            "outputFile": "com.luna.rest_test.app-mergeDebugResources-57:/values-hdpi-v4/values-hdpi-v4.xml",
+            "map": [
+                {
+                    "source": "/home/coleridge/.gradle/caches/8.13/transforms/be673728a0ec3c8d876c758b1a44d65f/transformed/appcompat-1.7.1/res/values-hdpi-v4/values-hdpi-v4.xml",
+                    "from": {
+                        "startLines": "2",
+                        "startColumns": "4",
+                        "startOffsets": "55",
+                        "endLines": "6",
+                        "endColumns": "13",
+                        "endOffsets": "327"
+                    }
+                }
+            ]
+        }
+    ]
+}
